@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: json-schema-to-pydantic
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/json_schema_to_pydantic-${{ version }}.tar.gz
-  sha256: fb115538fe32d28e5689632d0b61da8a4135bbe994313869372a57a3d0aa2cc9
+  sha256: 7cce33df59bba93804f420fe70322f24fccc0b60c623d61d2292e1317730a04d
 
 build:
   number: 0
